@@ -3,6 +3,8 @@ set -U fish_features ampersand-nobg-in-token,qmark-noglob
 test -e ~/.fish_profile && source ~/.fish_profile
 
 function postexec-source-profile --on-event fish_postexec
+    set_color --reset
+
     set command_line (echo $argv | string collect)
 
     if not string match -qr "^$EDITOR " "$command_line"
@@ -24,6 +26,11 @@ function postexec-source-profile --on-event fish_postexec
         echo -n "Sourcing "(echo $file | unexpand-home-tilde)"... "
         source $file
         echo done.
+    else if contains -- $file ~/.tmux.conf ~/.dotfiles/.tmux.conf
+        set start_message "#[fill=green,bg=green]Reloading "(echo $file | unexpand-home-tilde)"... "
+        tmux display $start_message
+        tmux source-file $file
+        tmux display "$start_message done."
     end
 end
 
