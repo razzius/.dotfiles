@@ -32,3 +32,9 @@ if test -n "$VIM_TERMINAL"
         printf '\033]7;file://%s\033\\' "$PWD"
     end
 end
+
+if type -q tmux
+    if not test -n "$TMUX"
+        exec tmux
+    end
+end
