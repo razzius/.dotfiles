@@ -1,5 +1,4 @@
 abbr -a -- - 'cd -'
-abbr -a -- .c ./configure
 abbr -a -- .e '~/.emacs.d'
 abbr -a -- .s '~/.dotfiles'
 abbr -a -- .t 'vim ~/.tmux.conf'
@@ -655,3 +654,6 @@ abbr -a -- hb hub
 abbr -a --position anywhere -- oepn open
 abbr -a --position anywhere -- Dont "Don\\'t"
 abbr -a --position anywhere -- scren screen
+abbr -a -- kilall killall
+abbr -a -- .c '~/.config'
+abbr -a -- .cf '~/.config/fish'
