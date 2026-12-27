@@ -649,3 +649,9 @@ abbr -a -- basenmae basename
 abbr -a -- hstiroy history
 abbr -a -- histoyr history
 abbr -a -- histyro history
+abbr -a -- ee 'emacs ~/.emacs.d/init.el'
+abbr -a -- va 'vim ~/.vim/after/plugin/abolish.vim'
+abbr -a -- hb hub
+abbr -a --position anywhere -- oepn open
+abbr -a --position anywhere -- Dont "Don\\'t"
+abbr -a --position anywhere -- scren screen
