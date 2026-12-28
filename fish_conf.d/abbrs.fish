@@ -660,3 +660,4 @@ abbr -a -- .cf '~/.config/fish'
 abbr -a --position anywhere -- witespace whitespace
 abbr -a --position anywhere -- doesnt "doesn\\'t"
 abbr -a --position anywhere -- funcitons functions
+abbr -a -- tme time
