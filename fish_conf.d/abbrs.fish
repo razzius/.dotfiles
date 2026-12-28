@@ -657,3 +657,6 @@ abbr -a --position anywhere -- scren screen
 abbr -a -- kilall killall
 abbr -a -- .c '~/.config'
 abbr -a -- .cf '~/.config/fish'
+abbr -a --position anywhere -- witespace whitespace
+abbr -a --position anywhere -- doesnt "doesn\\'t"
+abbr -a --position anywhere -- funcitons functions
